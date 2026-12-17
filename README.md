@@ -1,12 +1,12 @@
-# 你好，我是 WhatDoUMing
+# Hi，我是 WhatDoUMing
 
-我是一名本科生，正在准备测试开发方向的实习，也在学习后端。最近做得最多的是两个项目：AAMS 管理本地 Agent 的协作，潮汐清洗是我在 Godot 里做的一套横版战斗玩法。
+我是一名本科生，正在准备测试开发方向的实习，也在学习后端。最近在搞两个项目：AAMS 管理本地Agent集群的协作，潮汐清洗是我在 Godot 里做的一套横版战斗玩法。
 
 ## AAMS
 
-**Agents AutoLoop Management System** 是一个本地多 Agent 协作工具。我关心的是：看板说任务「已派出」之后，怎么知道它有没有执行、交回了什么？
+**Agents AutoLoop Management System** 是一个本地多 Agent 协作工具。人类注意力有限，本项目旨在用 agent 管理 agent，减少人类重复性工作，让agent自己派单、自己开会、自己审pr，只有重大决策以及需要客户侧反馈的问题才会来找人类。一部分内核来自**数字生命卡兹克**的***Auto-loop***。
 
-我把派发、执行和回执分开记录。以重试为例：请求可能已经到达，但返回丢了。重试时先按命令 ID 核对原单，避免重复派发；新命令还在排队时，也不能拿旧回执把它标成完成。
+我把派发、执行和回执分开记录。以重试为例：可能请求已经到达，但返回丢了。重试时先按命令 ID 核对原单，避免重复派发；
 
 [看公开前身 CAS 的回归用例](https://github.com/WhatDoUMing/codex-agents-team-sync/blob/c713d7f81614b89060aaaa8fd729b151f3f483eb/browser_qa.js#L226-L285)
 
